@@ -1,44 +1,27 @@
 # Hi, I'm Harsh Jha 👋
 
-### Data Analyst · ETL Pipelines · Geospatial Data · Python | SQL | Tableau | Power BI
+### Freelance Data Analyst · Dashboards · ETL & Automation · Python | SQL | Power BI | Tableau
 
-I build data pipelines that turn messy, scattered sources into clean, verified databases, and the
-dashboards, automations and apps people use to act on them, from SAP/Excel → Oracle ETL and
-Tableau Server dashboards for **GAIL India Limited** to an India-wide geospatial data platform.
+I help teams turn messy spreadsheets, exports and databases into **clean data, clear dashboards and
+reports that run themselves**. Two years of data analyst work for a trading firm and for
+**GAIL India Limited** (via Firmwise Services), plus a B.Tech in CSE (Data Science).
 
-📍 Noida, India · 🎓 B.Tech CSE (Data Science), UPES · 💼 2 years in data analytics
+**✅ Available for freelance projects.** Reach me on [LinkedIn](https://www.linkedin.com/in/harshjha24)
+or by [email](mailto:harshjha24102@gmail.com).
 
----
-
-### 🚀 What I'm building now
-
-**CGD Station Data Platform** · *private, in active development*
-An end-to-end platform mapping **CNG stations of City Gas Distribution operators across India**,
-serving 3,000+ stations today.
-
-- **Extraction:** Python pipeline per operator (`discover → fetch → parse → normalize → validate`), with
-  robots.txt **and** Terms-of-Use checks before any source is collected
-- **Automation:** Prefect flows run a new operator end to end (research report → extraction → audited
-  load), with an **Update** mode that only re-checks what changed and a weekly scheduled refresh
-- **Exact locations:** stations matched to their own pump on **Ola Maps**, confirmed by a second source
-  (OpenStreetMap); every station carries an honest precision class instead of a fake exact point
-- **Database:** PostgreSQL + PostGIS with numbered load batches, dry-run-then-commit loads, backups,
-  a change-audit table and SQL verification checks
-- **App:** FastAPI backend with spatial "near me" queries and a React Native (Expo) app with List/Map views
-  and an **Admin page** to run, approve and track extractions, shipped as an Android build and a web app
+📍 Noida, India · works remotely with clients anywhere
 
 ---
 
-### 🛠️ Tech stack
+### 🧰 What I can do for you
 
-| Area | Tools |
+| Service | What you get |
 |---|---|
-| **Languages** | Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, JavaScript |
-| **Databases** | Oracle, SQL Server (SSMS), PostgreSQL + PostGIS, MySQL, MongoDB |
-| **Data engineering** | ETL pipelines, workflow automation (Prefect), web scraping (Scrapy, Requests, BeautifulSoup, Playwright), data cleaning & validation, data modeling |
-| **Geospatial** | PostGIS, OpenStreetMap (Nominatim, Overpass), Ola Maps API, GeoJSON |
-| **BI & visualization** | Tableau & Tableau Server, Power BI (DAX), Looker Studio, Excel |
-| **Apps & cloud** | FastAPI, React Native / Expo, Next.js, AWS S3, Firebase, Git / GitHub |
+| **Power BI / Tableau dashboards** | KPI dashboards with filters and drill-downs, DAX measures, published and shared with your team |
+| **Data cleaning & ETL** | Excel, CSV, API or SAP exports cleaned, validated and loaded into SQL Server, PostgreSQL, Oracle or MySQL |
+| **Report automation** | Python scripts that replace hours of copy-paste each week, scheduled to run on their own |
+| **SQL analysis & reporting** | Queries, views and stored procedures for P&L, sales, inventory or operations reports |
+| **Web data collection** | Polite, terms-respecting scrapers that deliver clean CSV / GeoJSON / database tables |
 
 ---
 
@@ -46,11 +29,25 @@ serving 3,000+ stations today.
 
 | Project | What it shows |
 |---|---|
-| [**Automated Tradebook Data Pipeline**](https://github.com/Harsh24102/Automated-Tradebook-Data-Pipeline-ETL-and-SQL-Integration) | Python ETL for **1M+ tradebook records** into SQL Server, optimised procedures, Power BI (DAX) dashboards |
-| [**Spyder Project**](https://github.com/Harsh24102/Spyder-Project) | Scrapy pipeline that turns store-locator pages into GeoJSON, with tests (HERE Technologies internship) |
-| [**IoT Precision Agriculture**](https://github.com/Harsh24102/IOT-based-Precision-Agriculture) | Raspberry Pi sensors, trained ANFIS model + 15-rule fuzzy controller for irrigation, Firestore logging, live charts |
-| [**Vault Cloud**](https://github.com/Harsh24102/Vault_cloud) | Next.js file-sharing rooms: invites, S3 pre-signed uploads, Firestore chat |
+| [**Automated Tradebook Data Pipeline**](https://github.com/Harsh24102/Automated-Tradebook-Data-Pipeline-ETL-and-SQL-Integration) | Python ETL for **1M+ trade records** into SQL Server, optimised procedures, Power BI (DAX) dashboard. Demo runs on synthetic sample data |
 | [**SENSEX Crash Analysis**](https://github.com/Harsh24102/Stock-Market-Crash-Analysis) | 28 years of SENSEX drawdowns, crash periods and an early-warning rule tested on real data (pandas, Plotly) |
+| [**Store Locator Scraper**](https://github.com/Harsh24102/Spyder-Project) | Scrapy pipeline that turns store-locator pages into clean GeoJSON, with tests (HERE Technologies internship) |
+| [**IoT Precision Agriculture**](https://github.com/Harsh24102/IOT-based-Precision-Agriculture) | Sensor data pipeline to Firestore, trained ANFIS model + 15-rule fuzzy controller for irrigation |
+
+**In progress:** CGD Station Data Platform (private): a geospatial pipeline mapping 3,000+ CNG
+stations across India with Python, Prefect, PostgreSQL/PostGIS, FastAPI and a React Native app.
+
+---
+
+### 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| **BI & visualization** | Power BI (DAX), Tableau & Tableau Server, Looker Studio, Excel (pivot tables, lookups) |
+| **Languages** | Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly), SQL |
+| **Databases** | SQL Server (SSMS), Oracle, PostgreSQL + PostGIS, MySQL, MongoDB |
+| **Data engineering** | ETL pipelines, Prefect, data cleaning & validation, data modeling, web scraping (Scrapy, Playwright) |
+| **Other** | FastAPI, AWS S3, Firebase, Git / GitHub |
 
 ---
 
@@ -61,9 +58,12 @@ serving 3,000+ stations today.
 - **Data Engineer Intern**, HERE Technologies · *Jun – Jul 2023*
 - **Data Analyst Intern**, Lendingkart Finance · *Jul 2023*
 
+**Certifications:** Microsoft Power BI Data Analyst Associate · SQL for Data Science (Coursera) ·
+Python for Data Analysis (Coursera)
+
 ---
 
-### 📫 Connect
+### 📫 Let's work together
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harshjha24-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshjha24)
 [![Email](https://img.shields.io/badge/Email-harshjha24102%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:harshjha24102@gmail.com)
